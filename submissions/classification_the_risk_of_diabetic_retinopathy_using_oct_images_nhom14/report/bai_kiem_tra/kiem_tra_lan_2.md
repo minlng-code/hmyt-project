@@ -1,5 +1,8 @@
 # Bài kiểm tra lần 2 — nhom14 — [CLASSIFICATION THE RISK OF DIABETIC RETINOPATHY USING OCT IMAGES]
 
+> **Bản hợp nhất, lập ngày 28/12/2026.** Gộp hai tài liệu cùng mang tên "kiểm tra lần 2": (1) bài kiểm tra lần 2, phần A–D, số liệu tháng 11/2026; (2) biên bản chạy công cụ kiểm tra ngày 08/12/2026, nay là phần E.
+> Nội dung phần A–D giữ nguyên, kể cả các chỗ sai đã phát hiện sau này; đính chính nằm ở `kiem_tra_lan_3.md`, mục 0.2. Chỉ sửa ba lỗi trình bày: điền URL fork, điền ô trạng thái bị thiếu ở dòng "Đọc toàn văn" (B4), bỏ một ký tự `/` thừa (D).
+
 - Fork: https://github.com/minlng-code/hmyt-project · Nhánh: gd5-proposed-model
 - Đề tài: Phân loại nguy cơ bệnh võng mạc đái tháo đường (DR) bằng ảnh OCT — hai nhánh: (A) Harvard-FairVision DR, (B) OLIVES
 - Thành viên (MSSV) và vai trò:
